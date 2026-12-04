@@ -2,20 +2,31 @@
 @tailwind components;
 @tailwind utilities;
 
-/* :root {
-  --background: #ffffff;
-  --foreground: #171717;
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-paper font-sans text-ink antialiased; }
+  h1, h2 { @apply font-display font-extrabold tracking-tight; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-teal; }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-5xl px-5 sm:px-8; }
+  .btn { @apply inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors; }
+  .btn-main { @apply btn bg-maroon text-white hover:bg-ink; }
+  .btn-alt { @apply btn border-2 border-ink text-ink hover:bg-ink hover:text-white; }
+  .field { @apply mt-2 w-full rounded-xl border border-ink/20 bg-white px-4 py-3 text-base font-normal focus:border-teal; }
+
+  /* Karachi truck-art inspired band: the one decorative element */
+  .truck-band {
+    height: 10px;
+    background: repeating-linear-gradient(
+      135deg,
+      #7a1f35 0 18px, #f2b134 18px 36px, #0f6e66 36px 54px, #f7f8fa 54px 60px
+    );
   }
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-} */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}

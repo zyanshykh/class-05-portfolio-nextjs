@@ -1,5 +1,4 @@
 "use client";
-import Link from "next/link";
 import type { FormEvent } from "react";
 
 // Opens the visitor's email app with the message filled in
@@ -15,70 +14,29 @@ function handleSubmit(e: FormEvent<HTMLFormElement>) {
 
 export default function Contact() {
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen py-2 bg-gray-100 px-4">
-      <h1 className="text-4xl font-bold mb-6">Contact Me</h1>
-      <form onSubmit={handleSubmit} className="w-full max-w-md bg-white p-8 rounded-lg shadow-md">
-        <div className="mb-4">
-          <label
-            className="block text-gray-700 text-sm font-bold mb-2"
-            htmlFor="name"
-          >
-            Name
-          </label>
-          <input
-            type="text"
-            id="name"
-            name="name"
-            className="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring focus:border-blue-300"
-            placeholder="Your name"
-            required
-          />
-        </div>
+    <section className="wrap grid gap-10 py-14 md:grid-cols-2 md:py-24">
+      <div>
+        <h1 className="text-5xl sm:text-6xl">Contact me</h1>
+        <p className="mt-6 max-w-sm text-lg text-ink/75">
+          Fill in the form. Your email app will open with the message ready to send.
+        </p>
+      </div>
 
-        <div className="mb-4">
-          <label
-            className="block text-gray-700 text-sm font-bold mb-2"
-            htmlFor="email"
-          >
-            Email
-          </label>
-          <input
-            type="email"
-            id="email"
-            name="email"
-            className="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring focus:border-blue-300"
-            placeholder="Your email"
-            required
-          />
-        </div>
-
-        <div className="mb-6">
-          <label
-            className="block text-gray-700 text-sm font-bold mb-2"
-            htmlFor="message"
-          >
-            Message
-          </label>
-          <textarea
-            id="message"
-            name="message"
-            className="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring focus:border-blue-300"
-            placeholder="Your message"
-            rows={4}
-            required
-          ></textarea>
-        </div>
-
-        <button
-          type="submit"
-          className="w-full bg-blue-500 text-white font-bold py-2 px-4 rounded-lg hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-opacity-50"
-        >
-          Send Message
-        </button>
+      <form onSubmit={handleSubmit} className="space-y-5">
+        <label className="block font-semibold">
+          Name
+          <input type="text" name="name" autoComplete="name" className="field" required />
+        </label>
+        <label className="block font-semibold">
+          Email
+          <input type="email" name="email" autoComplete="email" className="field" required />
+        </label>
+        <label className="block font-semibold">
+          Message
+          <textarea name="message" rows={5} className="field" required />
+        </label>
+        <button type="submit" className="btn-main w-full">Open email app</button>
       </form>
-      <Link href="/" className="mt-4 text-blue-500 hover:underline">
-        Back to Home
-      </Link>
-    </div>
+    </section>
   );
 }
