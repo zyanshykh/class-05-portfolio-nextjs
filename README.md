@@ -28,8 +28,8 @@ Mera personal portfolio website, Karachi se. Mobile aur desktop dono ke liye ban
 Node.js 20 ya naya version chahiye.
 
 ```bash
-git clone https://github.com/zyanshykh/class-05-portfolio-nextjs.git
-cd class-05-portfolio-nextjs
+git clone https://github.com/zyanshykh/class-05-zayyanshaikh.git
+cd class-05-zayyanshaikh
 npm install
 ```
 
