@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Zayyan Shaikh | Web Developer ",
+  title: "Zayyan Shaikh | Web Developer",
   description: "Next.js, TypeScript aur Tailwind se websites banata hoon",
 };
 

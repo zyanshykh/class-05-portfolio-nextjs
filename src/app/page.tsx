@@ -1,27 +1,27 @@
-"use client";
 import Link from "next/link";
 import Image from "next/image";
 
 export default function Home() {
   return (
     <div className="flex flex-col items-center justify-center min-h-screen py-2 bg-gray-100">
-      <h1 className="text-4xl font-bold mb-6">~Welcome to Website~</h1>
-      <div className="w-32 h-32 mb-4">
+      <h1 className="text-4xl font-bold mb-6">Welcome to My Portfolio</h1>
+      <div className="mb-4">
         <Image
           src="/images/profile (1).png"
-          alt="M.Zayyan-Sheikh"
-          width={100}
-          height={100}
-          className="rounded-full"
+          alt="Zayyan Shaikh"
+          width={128}
+          height={128}
+          className="w-32 h-32 rounded-full object-cover"
+          priority
         />
       </div>
 
-      <h1 className="text-4xl font-bold mb-4">Hello, I’m M.Zayyan-Shaikh.</h1>
-      <p className="text-lg text-gray-700 mb-6">
-        I am a Class 10 student exploring the world of web development.
+      <h2 className="text-3xl font-bold mb-4 text-center">Hello, I’m Zayyan Shaikh.</h2>
+      <p className="text-lg text-gray-700 mb-6 text-center px-4">
+        I am a web developer learning backend systems.
       </p>
       <Link href="/about" className="text-blue-500 hover:underline">
-        ~About Me Learn More ~
+        Learn More About Me
       </Link>
     </div>
   );
