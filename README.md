@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Zayyan Shaikh | Portfolio
 
-## Getting Started
+Mera personal portfolio website, Karachi se. Mobile aur desktop dono ke liye bana hai.
 
-First, run the development server:
+**Live:** https://class-05-zayyanshaikh.vercel.app
+
+![Portfolio home page](docs/preview.png)
+
+## Features
+
+- Responsive, mobile-first design
+- Home, About aur Contact pages
+- Current page navbar mein highlight hota hai
+- Contact form jo visitor ki email app mein tayyar message kholta hai
+- Truck art se inspired colors
+
+## Tech stack
+
+- [Next.js 15](https://nextjs.org) (App Router)
+- React 19
+- TypeScript
+- Tailwind CSS 3
+- Fontsource (Bricolage Grotesque, Figtree)
+- Vercel pe deploy
+
+## Apne computer pe chalayein
+
+Node.js 20 ya naya version chahiye.
+
+```bash
+git clone https://github.com/zyanshykh/class-05-zayyanshaikh.git
+cd class-05-zayyanshaikh
+npm install
+```
+
+Root folder mein `.env.local` file banayein:
+
+```bash
+NEXT_PUBLIC_CONTACT_EMAIL=you@example.com
+```
+
+Phir:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Browser mein http://localhost:3000 kholein.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Folder structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/app/
+├── page.tsx          # Home
+├── about/page.tsx    # About
+├── contact/page.tsx  # Contact form
+├── components/       # Navbar, Footer
+├── layout.tsx        # Common layout aur metadata
+└── globals.css       # Global styles
+```
 
-## Learn More
+## Aage kya
 
-To learn more about Next.js, take a look at the following resources:
+- [ ] Projects section
+- [ ] Contact form ke liye apni API route (backend)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Zayyan Shaikh** · [GitHub](https://github.com/zyanshykh)
