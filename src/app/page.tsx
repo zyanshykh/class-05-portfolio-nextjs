@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import Projects from "./components/Projects";
 
 const skills = [
   { title: "Frontend", items: "HTML, CSS, JavaScript, TypeScript, Tailwind CSS, Next.js" },
@@ -37,6 +38,8 @@ export default function Home() {
           />
         </div>
       </section>
+
+      <Projects />
 
       <section className="border-t border-ink/10 bg-white py-14">
         <div className="wrap">

@@ -61,7 +61,7 @@ src/app/
 
 ## Aage kya
 
-- [ ] Projects section
+- [x] Projects section
 - [ ] Contact form ke liye apni API route (backend)
 
 ## Author
